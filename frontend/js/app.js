@@ -294,7 +294,7 @@
       const categories = Object.keys(CATEGORY_LABELS);
       const html = `
         <section class="hero">
-          <img src="images/hero-heritage.jpg" alt="Warm golden light highlighting Sri Lankan and South Asian heritage crafts" class="hero__bg" />
+          <img src="images/sl-hero-kandy-temple.jpg" alt="Temple of the Sacred Tooth Relic (Sri Dalada Maligawa) in Kandy, Sri Lanka" class="hero__bg" />
           <div class="hero__overlay"></div>
           <div class="container">
             <div class="hero__content animate-fade-up">

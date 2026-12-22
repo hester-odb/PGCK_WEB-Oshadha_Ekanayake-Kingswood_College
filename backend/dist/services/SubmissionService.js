@@ -1,11 +1,11 @@
 import crypto from 'node:crypto';
 import { NotFoundError, ValidationError } from '../domain/errors/AppError.js';
 const CATEGORY_DEFAULT_IMAGE = {
-    craft: 'images/craft-pattachitra.jpg',
-    folklore: 'images/tradition-theyyam.jpg',
-    festival: 'images/festival-hornbill.jpg',
-    place: 'images/place-hampi.jpg',
-    tradition: 'images/tradition-theyyam.jpg',
+    craft: 'images/sl-kolam-masks.jpg',
+    folklore: 'images/sl-jana-kavi.jpg',
+    festival: 'images/sl-esala-perahera.jpg',
+    place: 'images/sl-sigiriya.jpg',
+    tradition: 'images/sl-ves-dance.jpg',
 };
 const REGION_DEFAULT_COORDS = {
     North: { x: 185, y: 112 },

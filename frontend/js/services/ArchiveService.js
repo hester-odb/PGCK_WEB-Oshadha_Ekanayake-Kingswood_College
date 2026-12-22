@@ -407,11 +407,11 @@
 
     #promoteLocal(sub, slug) {
       const defaults = {
-        craft: 'images/craft-pattachitra.jpg',
-        folklore: 'images/tradition-theyyam.jpg',
-        festival: 'images/festival-hornbill.jpg',
-        place: 'images/place-hampi.jpg',
-        tradition: 'images/tradition-theyyam.jpg',
+        craft: 'images/sl-kolam-masks.jpg',
+        folklore: 'images/sl-jana-kavi.jpg',
+        festival: 'images/sl-esala-perahera.jpg',
+        place: 'images/sl-sigiriya.jpg',
+        tradition: 'images/sl-ves-dance.jpg',
       };
       const coords = {
         North: { x: 185, y: 112 },
@@ -436,7 +436,7 @@
         periodYear: 1850,
         preservationStatus: sub.preservationStatus,
         preservationScore: sub.preservationStatus === 'endangered' ? 30 : sub.preservationStatus === 'vulnerable' ? 58 : 82,
-        imageUrl: defaults[sub.category] || 'images/hero-heritage.jpg',
+        imageUrl: defaults[sub.category] || 'images/sl-hero-kandy-temple.jpg',
         accentColor: '#A93B24',
         summary: sub.story.slice(0, 210),
         narrationScript: `${sub.title}. ${sub.subtitle}. ${sub.story}`,
