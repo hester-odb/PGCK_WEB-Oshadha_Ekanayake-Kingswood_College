@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sl-q-1",
+    "question": "Which ingenious ancient Sri Lankan engineering feature safely regulated water pressure inside massive earthen wewa reservoirs?",
+    "options": [
+      "Bisokotuwa sluice valve pit",
+      "Archimedes bronze screw",
+      "Floating bamboo lock",
+      "Volcanic stone aqueduct"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Bisokotuwa ('queen's enclosure') was a brick-lined valve pit built inside reservoir bunds in Anuradhapura to regulate high water pressure and release irrigation water safely.",
+    "category": "place",
+    "difficulty": "medium",
+    "relatedSlug": "anuradhapura-hydraulic-heritage"
+  },
+  {
+    "id": "sl-q-2",
+    "question": "From which ancient all-night healing ritual did the iconic Kandyan Ves dance originate?",
+    "options": [
+      "Kolam Maduwa",
+      "Kohomba Kankariya",
+      "Sokari Drama",
+      "Rabana Festival"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kandyan Ves dance evolved directly from the sacred Kohomba Kankariya ritual, accompanied by the rhythmic pulse of the double-headed Geta Bera drum.",
+    "category": "tradition",
+    "difficulty": "easy",
+    "relatedSlug": "kandyan-ves-dance"
+  },
+  {
+    "id": "sl-q-3",
+    "question": "Which lightweight timber is traditionally smoke-dried and carved to make Ambalangoda Kolam and Sanni masks?",
+    "options": [
+      "Teak",
+      "Ebony",
+      "Kaduru wood",
+      "Mahogany"
+    ],
+    "correctIndex": 2,
+    "explanation": "Master carvers in Ambalangoda select lightweight marshland Kaduru wood and smoke-dry it over hearth fires so masks remain durable and comfortable for night-long dancing.",
+    "category": "craft",
+    "difficulty": "easy",
+    "relatedSlug": "ambalangoda-kolam-masks"
+  },
+  {
+    "id": "sl-q-4",
+    "question": "What poetic treasure is preserved on the polished lime-plaster Mirror Wall at Sigiriya Lion Rock?",
+    "options": [
+      "Over a thousand ancient Sinhala verses written by early travelers",
+      "Royal astronomical star charts",
+      "Spice trade shipping ledgers",
+      "Architectural blueprints in gold leaf"
+    ],
+    "correctIndex": 0,
+    "explanation": "Visitors from the 6th to 14th centuries scratched hundreds of moving Sinhala poems into the glazed Mirror Wall expressing awe at the cliff-side frescoes.",
+    "category": "place",
+    "difficulty": "medium",
+    "relatedSlug": "sigiriya-lion-rock"
+  },
+  {
+    "id": "sl-q-5",
+    "question": "Which delicate southern coastal craft uses dozens of hand-thrown wooden bobbins over a cylindrical pillow without a sewing needle?",
+    "options": [
+      "Dumbara Rataa",
+      "Beeralu Bobbin Lace",
+      "Batik wax dyeing",
+      "Rattan basketry"
+    ],
+    "correctIndex": 1,
+    "explanation": "Women artisans in Weligama and Galle braid fine cotton threads using rhythmic wooden Beeralu bobbins pinned over paper pattern grids.",
+    "category": "craft",
+    "difficulty": "easy",
+    "relatedSlug": "beeralu-bobbin-lace"
+  },
+  {
+    "id": "sl-q-6",
+    "question": "Which Sri Lankan folk poetry tradition was traditionally sung from elevated wooden watch-huts at night to protect ripening paddy fields?",
+    "options": [
+      "Pel Kavi",
+      "Viridu",
+      "Kaffrinha",
+      "Nadagam"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pel Kavi ('hut verses') filled the night air across terraced paddies—keeping wild elephants away while connecting distant farmers through responsive song.",
+    "category": "folklore",
+    "difficulty": "medium",
+    "relatedSlug": "jana-kavi-folk-songs"
+  },
+  {
+    "id": "sl-q-7",
+    "question": "How many consecutive days does Jaffna's celebrated Nallur Kandaswamy annual festival last?",
+    "options": [
+      "Seven days",
+      "Ten days",
+      "Fifteen days",
+      "Twenty-five days"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Nallur Kandaswamy Kovil festival spans 25 radiant days in Jaffna, making it Sri Lanka's longest continuous annual sacred festival.",
+    "category": "festival",
+    "difficulty": "medium",
+    "relatedSlug": "nallur-kandaswamy-festival"
+  },
+  {
+    "id": "sl-q-8",
+    "question": "In which village of the Central Highlands is the rare geometric Dumbara Rataa handloom weaving tradition still centered?",
+    "options": [
+      "Talagune",
+      "Hikkaduwa",
+      "Mannar",
+      "Bentota"
+    ],
+    "correctIndex": 0,
+    "explanation": "Talagune in the mist-wrapped Dumbara Valley remains the living stronghold of authentic Dumbara Rataa double-sided geometric weaving.",
+    "category": "craft",
+    "difficulty": "hard",
+    "relatedSlug": "dumbara-rataa-weaving"
+  }
+]

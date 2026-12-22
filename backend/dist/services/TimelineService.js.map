@@ -1,0 +1,1 @@
+{"version":3,"file":"TimelineService.js","sourceRoot":"","sources":["../../src/services/TimelineService.ts"],"names":[],"mappings":"AAGA;;GAEG;AACH,MAAM,OAAO,eAAe;IACjB,WAAW,CAAqB;IAEzC,YAAY,UAA8B;QACxC,IAAI,CAAC,WAAW,GAAG,UAAU,CAAC;IAChC,CAAC;IAEM,KAAK,CAAC,UAAU,CAAC,QAA2B;QACjD,OAAO,IAAI,CAAC,WAAW,CAAC,OAAO,CAAC,QAAQ,CAAC,CAAC;IAC5C,CAAC;CACF"}

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "sl-tl-1",
+    "year": -380,
+    "yearLabel": "c. 380 BCE",
+    "era": "Ancient Rajarata",
+    "title": "Founding of Anuradhapura & Sacred Wewas",
+    "region": "North Central",
+    "category": "place",
+    "description": "Sri Lanka's first capital emerges alongside pioneering cascading reservoirs and the Bisokotuwa sluice valve, sustaining lush dry-zone civilization for over a millennium.",
+    "relatedSlug": "anuradhapura-hydraulic-heritage",
+    "highlight": true
+  },
+  {
+    "id": "sl-tl-2",
+    "year": 350,
+    "yearLabel": "4th Century CE",
+    "era": "Sacred Traditions",
+    "title": "Early Processions Honoring the Tooth Relic",
+    "region": "Central",
+    "category": "festival",
+    "description": "Following the arrival of the Sacred Tooth Relic in Sri Lanka, annual ceremonial processions take root—evolving centuries later into the radiant Kandy Esala Perahera.",
+    "relatedSlug": "kandy-esala-perahera",
+    "highlight": true
+  },
+  {
+    "id": "sl-tl-3",
+    "year": 477,
+    "yearLabel": "477–495 CE",
+    "era": "Classical Engineering",
+    "title": "Construction of Sigiriya Sky Citadel",
+    "region": "Central",
+    "category": "place",
+    "description": "King Kashyapa transforms a soaring magma plug into a fortified garden city featuring gravity-fed fountains, vibrant cliff frescoes, and the Mirror Wall.",
+    "relatedSlug": "sigiriya-lion-rock",
+    "highlight": true
+  },
+  {
+    "id": "sl-tl-4",
+    "year": 1100,
+    "yearLabel": "Medieval Era",
+    "era": "Oral Poetry",
+    "title": "Flourishing of Jana Kavi & Pel Kavi",
+    "region": "Uva",
+    "category": "folklore",
+    "description": "Spoken harvest songs, watch-hut Pel Kavi melodies, and rhythmic Sivpada quatrains anchor rural kinship and storytelling across terraced valleys.",
+    "relatedSlug": "jana-kavi-folk-songs"
+  },
+  {
+    "id": "sl-tl-5",
+    "year": 1467,
+    "yearLabel": "15th Century CE",
+    "era": "Northern Kingdoms",
+    "title": "Establishment of Nallur Kandaswamy Sanctuary",
+    "region": "North",
+    "category": "festival",
+    "description": "A defining spiritual and musical landmark rises in Jaffna, preserving classical Nadaswaram, Thavil, and twenty-five-day annual Ther chariot traditions.",
+    "relatedSlug": "nallur-kandaswamy-festival"
+  },
+  {
+    "id": "sl-tl-6",
+    "year": 1560,
+    "yearLabel": "16th Century CE",
+    "era": "Maritime Exchange",
+    "title": "Beeralu Bobbin Lace & Galle Fort",
+    "region": "South",
+    "category": "craft",
+    "description": "Maritime trade along the southern coast sparks enduring coastal traditions: coral-masonry fortifications in Galle and delicate hand-thrown Beeralu lacework.",
+    "relatedSlug": "beeralu-bobbin-lace"
+  },
+  {
+    "id": "sl-tl-7",
+    "year": 1720,
+    "yearLabel": "18th Century CE",
+    "era": "Kandyan Golden Age",
+    "title": "Kandyan Ves Dance & Dumbara Rataa Weaving",
+    "region": "Central",
+    "category": "tradition",
+    "description": "Royal patronage in the Kandyan Kingdom refines highland performance arts, Geta Bera percussion, and geometric Talagune handloom weaving.",
+    "relatedSlug": "kandyan-ves-dance",
+    "highlight": true
+  },
+  {
+    "id": "sl-tl-8",
+    "year": 1820,
+    "yearLabel": "19th Century CE",
+    "era": "Coastal Folk Theatre",
+    "title": "Ambalangoda Kolam Mask Carvers",
+    "region": "South",
+    "category": "craft",
+    "description": "Artisan families along the southwest shore refine smoke-dried Kaduru woodcarving into expressive Kolam satire and healing Sanni masks.",
+    "relatedSlug": "ambalangoda-kolam-masks"
+  },
+  {
+    "id": "sl-tl-9",
+    "year": 1982,
+    "yearLabel": "1982–1988 CE",
+    "era": "Global Heritage Era",
+    "title": "Sigiriya, Anuradhapura & Galle Inscribed by UNESCO",
+    "region": "Central",
+    "category": "place",
+    "description": "International recognition accelerates structural conservation, micro-climate fresco monitoring, and living heritage zoning across the island.",
+    "relatedSlug": "galle-dutch-fort"
+  },
+  {
+    "id": "sl-tl-10",
+    "year": 2026,
+    "yearLabel": "Present Day",
+    "era": "Digital Preservation",
+    "title": "URUMAYA & Community Digital Archiving",
+    "region": "Central",
+    "category": "tradition",
+    "description": "Young Sri Lankan historians, technologists, and artisans unite to record endangered oral songs, weaves, and crafts for future generations.",
+    "highlight": true
+  }
+]
