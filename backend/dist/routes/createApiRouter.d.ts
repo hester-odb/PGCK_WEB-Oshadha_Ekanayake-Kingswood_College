@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { AgentController } from '../controllers/AgentController.js';
 import { BookmarkController } from '../controllers/BookmarkController.js';
 import { HeritageController } from '../controllers/HeritageController.js';
 import { QuizController } from '../controllers/QuizController.js';
@@ -12,6 +13,7 @@ export interface ApiControllers {
     readonly timeline: TimelineController;
     readonly quiz: QuizController;
     readonly stats: StatsController;
+    readonly agent: AgentController;
 }
 /**
  * Encapsulates REST route registration under /api/v1.

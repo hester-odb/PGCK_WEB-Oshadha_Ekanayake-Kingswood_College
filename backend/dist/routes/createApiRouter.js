@@ -27,6 +27,7 @@ export function createApiRouter(controllers) {
     router.get('/bookmarks', controllers.bookmarks.list);
     router.post('/bookmarks/:slug', controllers.bookmarks.add);
     router.delete('/bookmarks/:slug', controllers.bookmarks.remove);
+    router.post('/agent/chat', controllers.agent.chat);
     return router;
 }
 //# sourceMappingURL=createApiRouter.js.map

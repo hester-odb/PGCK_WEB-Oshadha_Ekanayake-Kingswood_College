@@ -405,6 +405,16 @@
       return { submission: updated };
     }
 
+    async askAgent(message, currentPath = '#/') {
+      if (this.#mode === 'live') {
+        return this.#fetchApi('/agent/chat', {
+          method: 'POST',
+          body: JSON.stringify({ message, currentPath }),
+        });
+      }
+      throw new Error('AGENT_OFFLINE');
+    }
+
     #promoteLocal(sub, slug) {
       const defaults = {
         craft: 'images/sl-kolam-masks.jpg',

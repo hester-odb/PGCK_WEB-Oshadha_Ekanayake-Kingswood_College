@@ -1,6 +1,7 @@
 import cors from 'cors';
 import express from 'express';
 import { AppConfig } from './config/AppConfig.js';
+import { AgentController } from './controllers/AgentController.js';
 import { BookmarkController } from './controllers/BookmarkController.js';
 import { HeritageController } from './controllers/HeritageController.js';
 import { QuizController } from './controllers/QuizController.js';
@@ -16,6 +17,7 @@ import { QuizRepository } from './repositories/QuizRepository.js';
 import { SubmissionRepository } from './repositories/SubmissionRepository.js';
 import { TimelineRepository } from './repositories/TimelineRepository.js';
 import { createApiRouter } from './routes/createApiRouter.js';
+import { AgentService } from './services/AgentService.js';
 import { BookmarkService } from './services/BookmarkService.js';
 import { HeritageService } from './services/HeritageService.js';
 import { QuizService } from './services/QuizService.js';
@@ -40,6 +42,7 @@ export function createApp(config = new AppConfig()) {
     const timelineService = new TimelineService(timelineRepository);
     const quizService = new QuizService(quizRepository);
     const statsService = new StatsService(heritageRepository, submissionRepository);
+    const agentService = new AgentService(heritageRepository, timelineRepository);
     // Controllers (thin HTTP translation layer)
     const controllers = {
         heritage: new HeritageController(heritageService),
@@ -48,6 +51,7 @@ export function createApp(config = new AppConfig()) {
         timeline: new TimelineController(timelineService),
         quiz: new QuizController(quizService),
         stats: new StatsController(statsService),
+        agent: new AgentController(agentService),
     };
     // Global middleware
     app.use(cors({

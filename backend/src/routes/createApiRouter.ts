@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { AgentController } from '../controllers/AgentController.js';
 import { BookmarkController } from '../controllers/BookmarkController.js';
 import { HeritageController } from '../controllers/HeritageController.js';
 import { QuizController } from '../controllers/QuizController.js';
@@ -14,6 +15,7 @@ export interface ApiControllers {
   readonly timeline: TimelineController;
   readonly quiz: QuizController;
   readonly stats: StatsController;
+  readonly agent: AgentController;
 }
 
 /**
@@ -50,6 +52,8 @@ export function createApiRouter(controllers: ApiControllers): Router {
   router.get('/bookmarks', controllers.bookmarks.list);
   router.post('/bookmarks/:slug', controllers.bookmarks.add);
   router.delete('/bookmarks/:slug', controllers.bookmarks.remove);
+
+  router.post('/agent/chat', controllers.agent.chat);
 
   return router;
 }

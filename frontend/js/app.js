@@ -60,10 +60,11 @@
 
     async start() {
       this.#api.onModeChange(() => this.#updateModeBadge());
-      window.addEventListener('hashchange', () => {
+      window.addEventListener('hashchange', async () => {
         this.#narrator.stop();
         this.#mobileMenuOpen = false;
-        void this.#renderRoute();
+        await this.#syncBookmarks();
+        await this.#renderRoute();
       });
 
       await this.#api.detectBackend();
@@ -1085,6 +1086,7 @@
   // Bootstrap application
   document.addEventListener('DOMContentLoaded', () => {
     const rootEl = document.getElementById('app');
+    const agentRoot = document.getElementById('agent-root');
     if (!rootEl || !root.Urumaya?.SeedData) return;
 
     const api = new root.Urumaya.ArchiveService(root.Urumaya.SeedData);
@@ -1092,5 +1094,29 @@
     const narrator = new root.Urumaya.NarratorEngine();
     const app = new UrumayaApp(rootEl, api, toast, narrator);
     void app.start();
+
+    if (agentRoot && root.Urumaya.HeritageAgent && root.Urumaya.AgentWidget) {
+      const heritageAgent = new root.Urumaya.HeritageAgent(api);
+      const widget = new root.Urumaya.AgentWidget(agentRoot, heritageAgent, async (action) => {
+        if (action.type === 'navigate' && action.target) {
+          window.location.hash = action.target;
+          return;
+        }
+        if (action.type === 'bookmark' && action.target) {
+          const added = await api.toggleBookmark(action.target);
+          toast.show(
+            added ? 'Saved story to your collection!' : 'Removed story from collection.',
+            added ? 'success' : 'info',
+          );
+          window.dispatchEvent(new Event('hashchange'));
+          return;
+        }
+        if (action.type === 'narrate' && action.target) {
+          narrator.play(action.target);
+          toast.show('Playing oral narration…', 'info');
+        }
+      });
+      widget.mount();
+    }
   });
 })(window);
